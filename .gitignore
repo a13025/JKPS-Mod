@@ -1,0 +1,14 @@
+# CMake build tree
+/build/
+
+# Published artifact and runtime files
+/dist/
+*.exe
+JKPS.cfg
+tmpJKPS.cfg
+JKPS_errlog.txt
+
+# Object files and logs
+*.obj
+*.o
+*.log
